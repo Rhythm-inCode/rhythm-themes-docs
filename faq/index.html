@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FAQ · Specimen theme documentation</title>
+  <meta name="description" content="Documentation for the Specimen Shopify theme by Rhythm Themes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/rhythm-themes-docs/assets/site.css">
+</head>
+<body class="page--faq" data-base="/rhythm-themes-docs">
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <div class="shell">
+    <header class="rail" id="rail">
+      <div class="rail__top">
+        <a class="brand" href="/rhythm-themes-docs/">
+          <span class="brand__name">Specimen</span>
+          <span class="brand__label">Theme documentation</span>
+        </a>
+        <button class="rail__toggle" type="button" aria-expanded="false" aria-controls="rail-body" data-nav-toggle>
+          <span class="rail__toggle-text">Menu</span>
+        </button>
+      </div>
+
+      <div class="rail__body" id="rail-body">
+        <div class="search">
+          <label class="visually-hidden" for="search-input">Search the documentation</label>
+          <input class="search__input" id="search-input" type="search" placeholder="Search" autocomplete="off" data-search-input>
+          <p class="visually-hidden" role="status" data-search-status></p>
+          <ul class="search__results" role="list" data-search-results hidden></ul>
+        </div>
+
+        <nav class="nav" aria-label="Documentation">
+          <ol class="nav__list" role="list">
+            <li><a class="nav__link" href="/rhythm-themes-docs/"><span class="nav__number" aria-hidden="true">01</span><span>Getting started</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/theme-settings/"><span class="nav__number" aria-hidden="true">02</span><span>Theme settings</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/header-and-navigation/"><span class="nav__number" aria-hidden="true">03</span><span>Header and navigation rail</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/home-page-sections/"><span class="nav__number" aria-hidden="true">04</span><span>Home page sections</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/collections-and-search/"><span class="nav__number" aria-hidden="true">05</span><span>Collections and search</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/product-page/"><span class="nav__number" aria-hidden="true">06</span><span>Product page</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/jewelry-features/"><span class="nav__number" aria-hidden="true">07</span><span>Jewelry features</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/cart-and-pages/"><span class="nav__number" aria-hidden="true">08</span><span>Cart, blog and other pages</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/faq/" aria-current="page"><span class="nav__number" aria-hidden="true">09</span><span>FAQ</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/support/"><span class="nav__number" aria-hidden="true">10</span><span>Support</span></a></li>
+          </ol>
+        </nav>
+
+        <div class="rail__footer">
+          <a class="button button--rail" href="/rhythm-themes-docs/support/">Contact support</a>
+          <p class="rail__note">Replies within two business days</p>
+        </div>
+      </div>
+    </header>
+
+    <div class="main">
+      <main class="content" id="content" tabindex="-1">
+        <p class="eyebrow">09 · Documentation</p>
+        <h1 id="frequently-asked-questions">Frequently asked questions</h1>
+<h3 id="my-filters-dont-appear-on-collection-pages">My filters don't appear on collection pages.</h3>
+<p>Filters come from the free Shopify <strong>Search and Discovery</strong> app. Install it, then add filters under <strong>Filters</strong>. Also check that <strong>Show filters</strong> is on in the collection page section. On large screens filters are in the navigation rail. If <strong>Show filters in the navigation rail</strong> is off in the header section, use the <strong>Filter</strong> button instead.</p>
+<h3 id="some-option-values-dont-show-as-swatches">Some option values don't show as swatches.</h3>
+<p>The option name must be listed in <strong>Options shown as swatches</strong>, and the value needs a color. Either set swatches in the product's category settings in the Shopify admin, or add a line to <strong>Swatch colors</strong>, for example <code>Gold: #D9B45A</code>. See <a href="/rhythm-themes-docs/jewelry-features/#swatches">Swatches</a>.</p>
+<h3 id="how-do-i-charge-for-engraving">How do I charge for engraving?</h3>
+<p>Engraving and gift options save details on the order but don't change the price. Create a separate product or variant for the fee, or use an app that adds paid options.</p>
+<h3 id="the-navigation-rail-is-too-wide-or-too-narrow">The navigation rail is too wide or too narrow.</h3>
+<p>Change <strong>Theme settings &gt; Layout &gt; Navigation rail width</strong>.</p>
+<h3 id="can-i-use-a-normal-top-header-on-desktop">Can I use a normal top header on desktop?</h3>
+<p>No. The navigation rail is a core part of the Specimen design. On screens narrower than 990 px the header is a standard top bar.</p>
+<h3 id="the-on-this-page-index-doesnt-appear-on-a-product-page">The "On this page" index doesn't appear on a product page.</h3>
+<p>The index appears on screens 990 px and wider when <strong>Show page index in the navigation rail</strong> is on in the header section. It needs at least two parts to list, such as images and a description.</p>
+<h3 id="image-captions-dont-appear-under-product-images">Image captions don't appear under product images.</h3>
+<p>Turn on <strong>Show plate numbers and captions</strong> in the product section, then add alt text to each image in the Shopify admin. Alt text that's the same as the product title isn't shown as a caption.</p>
+<h3 id="how-do-i-show-complementary-products">How do I show complementary products?</h3>
+<p>Set the <strong>Recommendation type</strong> of a product recommendations section to <strong>Complementary products</strong>, then choose complementary products for each product in the Search and Discovery app.</p>
+<h3 id="the-page-index-or-filters-look-wrong-after-i-edited-theme-code">The page index or filters look wrong after I edited theme code.</h3>
+<p>Restore the original files from your backup theme, or contact support. Code changes made outside the theme editor aren't covered by support.</p>
+<h3 id="shop-pay-installments-or-pickup-availability-dont-show">Shop Pay Installments or pickup availability don't show.</h3>
+<p>These depend on your store settings. Shop Pay Installments needs Shop Pay and a supported region. Pickup availability needs local pickup turned on for a location in <strong>Settings &gt; Shipping and delivery</strong>.</p>
+<h3 id="how-do-i-update-the-theme">How do I update the theme?</h3>
+<p>When a new version is released, Shopify shows an update notice in <strong>Online Store &gt; Themes</strong>. Updating adds a new copy of the theme with your settings carried over. Check it before publishing.</p>
+        <nav class="pager" aria-label="Pages"><a class="pager__link" href="/rhythm-themes-docs/cart-and-pages/"><span class="micro">Previous</span><span class="pager__title">Cart, blog and other pages</span></a><a class="pager__link pager__link--next" href="/rhythm-themes-docs/support/"><span class="micro">Next</span><span class="pager__title">Support</span></a></nav>
+      </main>
+      <aside class="aside"></aside>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>Specimen is a Shopify theme by Rhythm Themes. <a href="/rhythm-themes-docs/support/">Contact support</a></p>
+  </footer>
+
+  <script src="/rhythm-themes-docs/assets/site.js" defer></script>
+</body>
+</html>

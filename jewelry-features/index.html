@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jewelry features · Specimen theme documentation</title>
+  <meta name="description" content="Documentation for the Specimen Shopify theme by Rhythm Themes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/rhythm-themes-docs/assets/site.css">
+</head>
+<body class="page--jewelry-features" data-base="/rhythm-themes-docs">
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <div class="shell">
+    <header class="rail" id="rail">
+      <div class="rail__top">
+        <a class="brand" href="/rhythm-themes-docs/">
+          <span class="brand__name">Specimen</span>
+          <span class="brand__label">Theme documentation</span>
+        </a>
+        <button class="rail__toggle" type="button" aria-expanded="false" aria-controls="rail-body" data-nav-toggle>
+          <span class="rail__toggle-text">Menu</span>
+        </button>
+      </div>
+
+      <div class="rail__body" id="rail-body">
+        <div class="search">
+          <label class="visually-hidden" for="search-input">Search the documentation</label>
+          <input class="search__input" id="search-input" type="search" placeholder="Search" autocomplete="off" data-search-input>
+          <p class="visually-hidden" role="status" data-search-status></p>
+          <ul class="search__results" role="list" data-search-results hidden></ul>
+        </div>
+
+        <nav class="nav" aria-label="Documentation">
+          <ol class="nav__list" role="list">
+            <li><a class="nav__link" href="/rhythm-themes-docs/"><span class="nav__number" aria-hidden="true">01</span><span>Getting started</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/theme-settings/"><span class="nav__number" aria-hidden="true">02</span><span>Theme settings</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/header-and-navigation/"><span class="nav__number" aria-hidden="true">03</span><span>Header and navigation rail</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/home-page-sections/"><span class="nav__number" aria-hidden="true">04</span><span>Home page sections</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/collections-and-search/"><span class="nav__number" aria-hidden="true">05</span><span>Collections and search</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/product-page/"><span class="nav__number" aria-hidden="true">06</span><span>Product page</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/jewelry-features/" aria-current="page"><span class="nav__number" aria-hidden="true">07</span><span>Jewelry features</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/cart-and-pages/"><span class="nav__number" aria-hidden="true">08</span><span>Cart, blog and other pages</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/faq/"><span class="nav__number" aria-hidden="true">09</span><span>FAQ</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/support/"><span class="nav__number" aria-hidden="true">10</span><span>Support</span></a></li>
+          </ol>
+        </nav>
+
+        <div class="rail__footer">
+          <a class="button button--rail" href="/rhythm-themes-docs/support/">Contact support</a>
+          <p class="rail__note">Replies within two business days</p>
+        </div>
+      </div>
+    </header>
+
+    <div class="main">
+      <main class="content" id="content" tabindex="-1">
+        <p class="eyebrow">07 · Documentation</p>
+        <h1 id="jewelry-features">Jewelry features</h1>
+<h2 id="swatches">Swatches</h2>
+<p>The <strong>Variant picker</strong> block shows options as color swatches or as buttons.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Options shown as swatches</td>
+<td>Option names to show as swatches, separated by commas. The default is <code>Metal, Finish, Color</code>. Other options, such as Ring size, are shown as buttons.</td>
+</tr>
+<tr>
+<td>Swatch colors</td>
+<td>One color per line, written as <code>name: color</code>, for example <code>Rose gold: #D9A38A</code>. Used when a swatch isn't set in the Shopify admin.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Swatch colors come from two places, in this order:</p>
+<ol>
+<li><strong>Shopify swatches</strong>: if you've linked an option to a category metafield with swatch colors or images in the product's <strong>Category</strong> settings, those swatches are used.</li>
+<li><strong>The Swatch colors setting</strong>: if there's no Shopify swatch, the theme looks for the option value in this list. The match ignores capital letters.</li>
+</ol>
+<p>If a value is in neither place, it's shown as a button. For example, a product with the value <strong>Gold</strong> needs a line <code>Gold: #D9B45A</code> to show a swatch.</p>
+<p>Option values that aren't available for the current selection are shown faded, and screen readers announce them as unavailable. Customers can still select them to see the product image and price, but the add to cart button shows that the combination is unavailable.</p>
+<h2 id="size-guide">Size guide</h2>
+<p>The <strong>Size guide</strong> block adds a link next to the variant picker that opens a size guide in a dialog.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Link label</td>
+<td>The link text, for example "Ring size guide".</td>
+</tr>
+<tr>
+<td>Page</td>
+<td>A page to show in the dialog. Create the page in <strong>Online Store &gt; Pages</strong>, with a size chart table if you like.</td>
+</tr>
+<tr>
+<td>Text</td>
+<td>Shown when no page is selected.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="engraving">Engraving</h2>
+<p>The <strong>Engraving</strong> block adds an <strong>Add engraving</strong> checkbox. When a customer checks it, a text field appears with a live character count and a preview of the text.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Checkbox label</td>
+<td>The checkbox text.</td>
+</tr>
+<tr>
+<td>Maximum characters</td>
+<td>8 to 32 characters.</td>
+</tr>
+<tr>
+<td>Note</td>
+<td>Optional text under the field, for example how long engraving takes.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The engraving text is saved on the order as a line item property called <strong>Engraving</strong>. You'll see it on the order in your Shopify admin.</p>
+<p><strong>Engraving doesn't change the price.</strong> To charge for engraving, create a separate product or variant for the engraving fee, or use an app.</p>
+<h2 id="gift-options">Gift options</h2>
+<p>The <strong>Gift options</strong> block adds a <strong>This is a gift</strong> checkbox. When checked, customers can write a gift message of up to 200 characters. Both are saved on the order as line item properties (<strong>Gift: Yes</strong> and <strong>Gift message</strong>). Like engraving, gift options don't change the price.</p>
+<h2 id="gift-cards">Gift cards</h2>
+<p>Gift card products show a recipient form in the <strong>Buy buttons</strong> block, so customers can send a gift card to someone else by email on a date they choose. The gift card page that recipients receive shows the card's balance, code, expiry date, a QR code and a link to add the card to Apple Wallet.</p>
+        <nav class="pager" aria-label="Pages"><a class="pager__link" href="/rhythm-themes-docs/product-page/"><span class="micro">Previous</span><span class="pager__title">Product page</span></a><a class="pager__link pager__link--next" href="/rhythm-themes-docs/cart-and-pages/"><span class="micro">Next</span><span class="pager__title">Cart, blog and other pages</span></a></nav>
+      </main>
+      <aside class="aside"><nav class="toc" aria-labelledby="toc-label"><p class="micro" id="toc-label">On this page</p><ol class="toc__list"><li><a href="#swatches">Swatches</a></li>
+<li><a href="#size-guide">Size guide</a></li>
+<li><a href="#engraving">Engraving</a></li>
+<li><a href="#gift-options">Gift options</a></li>
+<li><a href="#gift-cards">Gift cards</a></li></ol></nav></aside>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>Specimen is a Shopify theme by Rhythm Themes. <a href="/rhythm-themes-docs/support/">Contact support</a></p>
+  </footer>
+
+  <script src="/rhythm-themes-docs/assets/site.js" defer></script>
+</body>
+</html>

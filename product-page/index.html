@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product page · Specimen theme documentation</title>
+  <meta name="description" content="Documentation for the Specimen Shopify theme by Rhythm Themes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/rhythm-themes-docs/assets/site.css">
+</head>
+<body class="page--product-page" data-base="/rhythm-themes-docs">
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <div class="shell">
+    <header class="rail" id="rail">
+      <div class="rail__top">
+        <a class="brand" href="/rhythm-themes-docs/">
+          <span class="brand__name">Specimen</span>
+          <span class="brand__label">Theme documentation</span>
+        </a>
+        <button class="rail__toggle" type="button" aria-expanded="false" aria-controls="rail-body" data-nav-toggle>
+          <span class="rail__toggle-text">Menu</span>
+        </button>
+      </div>
+
+      <div class="rail__body" id="rail-body">
+        <div class="search">
+          <label class="visually-hidden" for="search-input">Search the documentation</label>
+          <input class="search__input" id="search-input" type="search" placeholder="Search" autocomplete="off" data-search-input>
+          <p class="visually-hidden" role="status" data-search-status></p>
+          <ul class="search__results" role="list" data-search-results hidden></ul>
+        </div>
+
+        <nav class="nav" aria-label="Documentation">
+          <ol class="nav__list" role="list">
+            <li><a class="nav__link" href="/rhythm-themes-docs/"><span class="nav__number" aria-hidden="true">01</span><span>Getting started</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/theme-settings/"><span class="nav__number" aria-hidden="true">02</span><span>Theme settings</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/header-and-navigation/"><span class="nav__number" aria-hidden="true">03</span><span>Header and navigation rail</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/home-page-sections/"><span class="nav__number" aria-hidden="true">04</span><span>Home page sections</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/collections-and-search/"><span class="nav__number" aria-hidden="true">05</span><span>Collections and search</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/product-page/" aria-current="page"><span class="nav__number" aria-hidden="true">06</span><span>Product page</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/jewelry-features/"><span class="nav__number" aria-hidden="true">07</span><span>Jewelry features</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/cart-and-pages/"><span class="nav__number" aria-hidden="true">08</span><span>Cart, blog and other pages</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/faq/"><span class="nav__number" aria-hidden="true">09</span><span>FAQ</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/support/"><span class="nav__number" aria-hidden="true">10</span><span>Support</span></a></li>
+          </ol>
+        </nav>
+
+        <div class="rail__footer">
+          <a class="button button--rail" href="/rhythm-themes-docs/support/">Contact support</a>
+          <p class="rail__note">Replies within two business days</p>
+        </div>
+      </div>
+    </header>
+
+    <div class="main">
+      <main class="content" id="content" tabindex="-1">
+        <p class="eyebrow">06 · Documentation</p>
+        <h1 id="product-page">Product page</h1>
+<p>The Specimen product page is laid out like a specimen sheet: images on the left, and on large screens a product information panel on the right that stays in view while customers scroll.</p>
+<h2 id="section-settings">Section settings</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Color scheme</td>
+<td>Colors of the section.</td>
+</tr>
+<tr>
+<td>Media ratio</td>
+<td>Portrait or Square images. The first image is shown wider on large screens.</td>
+</tr>
+<tr>
+<td>Show plate numbers and captions</td>
+<td>Numbers each image as a plate and shows its alt text as a caption. See <a href="#plates">Plates</a>.</td>
+</tr>
+<tr>
+<td>Sticky product information on large screens</td>
+<td>Keeps the information panel in view while customers scroll. If the panel is taller than the screen, it scrolls on its own.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="plates">Plates</h2>
+<p>When <strong>Show plate numbers and captions</strong> is on, each image is labeled <strong>Plate 01</strong>, <strong>Plate 02</strong> and so on. If an image has alt text, it's shown next to the label as a caption, for example "Rose gold band, side view".</p>
+<p>To add alt text:</p>
+<ol>
+<li>Open the product in <strong>Products</strong>.</li>
+<li>Click an image, then click <strong>Add alt text</strong>.</li>
+<li>Describe the image and save.</li>
+</ol>
+<p>Alt text that only repeats the product title isn't shown as a caption. For products with 2 to 8 images, each plate is also listed in the rail's <strong>On this page</strong> index.</p>
+<h2 id="blocks">Blocks</h2>
+<p>Add, remove and reorder blocks in the product section. The default order is:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Block</th>
+<th>What it shows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Vendor</td>
+<td>The vendor and product type.</td>
+</tr>
+<tr>
+<td>Title</td>
+<td>The product title.</td>
+</tr>
+<tr>
+<td>Price</td>
+<td>Price, sale price, unit price, and a tax and shipping note.</td>
+</tr>
+<tr>
+<td>Variant picker</td>
+<td>Product options as swatches or buttons. See <a href="/rhythm-themes-docs/jewelry-features/#swatches">Swatches</a>.</td>
+</tr>
+<tr>
+<td>Size guide</td>
+<td>A link that opens a size guide. See <a href="/rhythm-themes-docs/jewelry-features/#size-guide">Size guide</a>.</td>
+</tr>
+<tr>
+<td>Quantity selector</td>
+<td>Quantity buttons.</td>
+</tr>
+<tr>
+<td>Engraving</td>
+<td>An optional engraving field. See <a href="/rhythm-themes-docs/jewelry-features/#engraving">Engraving</a>.</td>
+</tr>
+<tr>
+<td>Gift options</td>
+<td>A gift checkbox and message. See <a href="/rhythm-themes-docs/jewelry-features/#gift-options">Gift options</a>.</td>
+</tr>
+<tr>
+<td>Buy buttons</td>
+<td>Add to cart and, if turned on, dynamic checkout buttons such as Shop Pay. Also shows the gift card recipient form, subscription options and Shop Pay Installments when they apply.</td>
+</tr>
+<tr>
+<td>Pickup availability</td>
+<td>Shows whether the selected variant can be picked up in store. Requires local pickup to be set up in <strong>Settings &gt; Shipping and delivery</strong>.</td>
+</tr>
+<tr>
+<td>Detail row</td>
+<td>A label and value, such as "Material: 18k gold". Add one block per row. Rows stack like a specification table.</td>
+</tr>
+<tr>
+<td>Description</td>
+<td>The product description.</td>
+</tr>
+<tr>
+<td>Text</td>
+<td>Any extra text.</td>
+</tr>
+<tr>
+<td>Collapsible row</td>
+<td>A heading that opens to show more content, such as care or shipping information.</td>
+</tr>
+<tr>
+<td>Custom liquid</td>
+<td>Your own code.</td>
+</tr>
+<tr>
+<td>Apps</td>
+<td>Blocks from apps you've installed.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="media">Media</h2>
+<p>Specimen supports images, videos, YouTube and Vimeo videos, and 3D models. When a customer chooses a variant that has its own image, the gallery moves to that image.</p>
+<h2 id="recommendations">Recommendations</h2>
+<p>The product template includes two <strong>Product recommendations</strong> sections below the product:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Heading</td>
+<td>The title above the products.</td>
+</tr>
+<tr>
+<td>Recommendation type</td>
+<td><strong>Related products</strong> are chosen by Shopify. <strong>Complementary products</strong> are chosen by you in the Search and Discovery app.</td>
+</tr>
+<tr>
+<td>Products to show / Columns / Image ratio</td>
+<td>Layout of the products.</td>
+</tr>
+</tbody>
+</table></div>
+<p>A recommendation section is hidden when there are no products to show.</p>
+        <nav class="pager" aria-label="Pages"><a class="pager__link" href="/rhythm-themes-docs/collections-and-search/"><span class="micro">Previous</span><span class="pager__title">Collections and search</span></a><a class="pager__link pager__link--next" href="/rhythm-themes-docs/jewelry-features/"><span class="micro">Next</span><span class="pager__title">Jewelry features</span></a></nav>
+      </main>
+      <aside class="aside"><nav class="toc" aria-labelledby="toc-label"><p class="micro" id="toc-label">On this page</p><ol class="toc__list"><li><a href="#section-settings">Section settings</a></li>
+<li><a href="#plates">Plates</a></li>
+<li><a href="#blocks">Blocks</a></li>
+<li><a href="#media">Media</a></li>
+<li><a href="#recommendations">Recommendations</a></li></ol></nav></aside>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>Specimen is a Shopify theme by Rhythm Themes. <a href="/rhythm-themes-docs/support/">Contact support</a></p>
+  </footer>
+
+  <script src="/rhythm-themes-docs/assets/site.js" defer></script>
+</body>
+</html>
