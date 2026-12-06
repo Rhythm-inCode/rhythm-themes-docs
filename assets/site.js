@@ -1,4 +1,4 @@
-/* Specimen documentation: mobile menu, search, "On this page" highlight and support form labels. */
+/* Assay documentation: mobile menu, search, "On this page" highlight and support form labels. */
 (() => {
   const base = document.body.dataset.base || '';
 
