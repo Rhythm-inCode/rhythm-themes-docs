@@ -39,12 +39,13 @@
 <li><a class="nav__link" href="/rhythm-themes-docs/theme-settings/"><span class="nav__number" aria-hidden="true">02</span><span>Theme settings</span></a></li>
 <li><a class="nav__link" href="/rhythm-themes-docs/header-and-navigation/" aria-current="page"><span class="nav__number" aria-hidden="true">03</span><span>Header and navigation rail</span></a></li>
 <li><a class="nav__link" href="/rhythm-themes-docs/home-page-sections/"><span class="nav__number" aria-hidden="true">04</span><span>Home page sections</span></a></li>
-<li><a class="nav__link" href="/rhythm-themes-docs/collections-and-search/"><span class="nav__number" aria-hidden="true">05</span><span>Collections and search</span></a></li>
-<li><a class="nav__link" href="/rhythm-themes-docs/product-page/"><span class="nav__number" aria-hidden="true">06</span><span>Product page</span></a></li>
-<li><a class="nav__link" href="/rhythm-themes-docs/jewelry-features/"><span class="nav__number" aria-hidden="true">07</span><span>Jewelry features</span></a></li>
-<li><a class="nav__link" href="/rhythm-themes-docs/cart-and-pages/"><span class="nav__number" aria-hidden="true">08</span><span>Cart, blog and other pages</span></a></li>
-<li><a class="nav__link" href="/rhythm-themes-docs/faq/"><span class="nav__number" aria-hidden="true">09</span><span>FAQ</span></a></li>
-<li><a class="nav__link" href="/rhythm-themes-docs/support/"><span class="nav__number" aria-hidden="true">10</span><span>Support</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/true-scale/"><span class="nav__number" aria-hidden="true">05</span><span>True Scale</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/collections-and-search/"><span class="nav__number" aria-hidden="true">06</span><span>Collections and search</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/product-page/"><span class="nav__number" aria-hidden="true">07</span><span>Product page</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/jewelry-features/"><span class="nav__number" aria-hidden="true">08</span><span>Jewelry features</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/cart-and-pages/"><span class="nav__number" aria-hidden="true">09</span><span>Cart, blog and other pages</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/faq/"><span class="nav__number" aria-hidden="true">10</span><span>FAQ</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/support/"><span class="nav__number" aria-hidden="true">11</span><span>Support</span></a></li>
           </ol>
         </nav>
 
@@ -77,7 +78,7 @@
 <tbody>
 <tr>
 <td>Color scheme</td>
-<td>Colors of the rail and the mobile header. Scheme 3 (dark) is the default.</td>
+<td>Colors of the rail and the mobile header. Scheme 2 is the default.</td>
 </tr>
 <tr>
 <td>Logo</td>
@@ -122,13 +123,52 @@
 <h2 id="on-this-page-index">On this page index</h2>
 <p>On product pages, the rail lists the parts of the page in order: product images, details, description, collapsible rows and the recommendation sections below the product. The part currently on screen is marked with a line. Clicking an item scrolls to it, and opens it if it's a collapsible row.</p>
 <p>The list is built from the blocks and sections on your product template, so it follows the order you set in the theme editor. Hidden blocks don't appear. If <strong>Show plate numbers and captions</strong> is on and a product has 2 to 8 media, each image is listed as a plate. See <a href="/rhythm-themes-docs/product-page/#plates">Product page</a>.</p>
+<h2 id="status-bar">Status bar</h2>
+<p>A thin bar across the top of every page, above the page content. It has its own section group, so it appears in the theme editor above the page's sections.</p>
+<ul>
+<li>On the left, a short line of text, such as the name of your current catalogue, with an optional link.</li>
+<li>On the right, the shopper's <strong>calibration status</strong>: an amber dot and <strong>Sizes approximate · Calibrate screen</strong> before calibrating, a green dot and <strong>Screen calibrated · showing 1 : 1</strong> after. Clicking it opens the calibrator.</li>
+<li>The shopper's <strong>saved ring size</strong>, once they have used the <a href="/rhythm-themes-docs/home-page-sections/#ring-sizer">ring sizer</a>.</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Text / Link</td>
+<td>The line on the left. Hidden on small screens.</td>
+</tr>
+<tr>
+<td>Show screen calibration status</td>
+<td>Shows the status and calibrate button.</td>
+</tr>
+<tr>
+<td>Show saved ring size</td>
+<td>Shows the size saved with the ring sizer.</td>
+</tr>
+<tr>
+<td>Ring size link</td>
+<td>Where the ring size links to, usually the page with your ring sizer.</td>
+</tr>
+<tr>
+<td>Color scheme</td>
+<td>Colors of the bar.</td>
+</tr>
+</tbody>
+</table></div>
+<p>To remove the bar, hide or delete the section in the theme editor.</p>
         <nav class="pager" aria-label="Pages"><a class="pager__link" href="/rhythm-themes-docs/theme-settings/"><span class="micro">Previous</span><span class="pager__title">Theme settings</span></a><a class="pager__link pager__link--next" href="/rhythm-themes-docs/home-page-sections/"><span class="micro">Next</span><span class="pager__title">Home page sections</span></a></nav>
       </main>
       <aside class="aside"><nav class="toc" aria-labelledby="toc-label"><p class="micro" id="toc-label">On this page</p><ol class="toc__list"><li><a href="#header-settings">Header settings</a></li>
 <li><a href="#menus">Menus</a></li>
 <li><a href="#customer-accounts">Customer accounts</a></li>
 <li><a href="#filters-in-the-rail">Filters in the rail</a></li>
-<li><a href="#on-this-page-index">On this page index</a></li></ol></nav></aside>
+<li><a href="#on-this-page-index">On this page index</a></li>
+<li><a href="#status-bar">Status bar</a></li></ol></nav></aside>
     </div>
   </div>
 

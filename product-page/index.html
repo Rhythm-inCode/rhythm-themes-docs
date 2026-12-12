@@ -39,12 +39,13 @@
 <li><a class="nav__link" href="/rhythm-themes-docs/theme-settings/"><span class="nav__number" aria-hidden="true">02</span><span>Theme settings</span></a></li>
 <li><a class="nav__link" href="/rhythm-themes-docs/header-and-navigation/"><span class="nav__number" aria-hidden="true">03</span><span>Header and navigation rail</span></a></li>
 <li><a class="nav__link" href="/rhythm-themes-docs/home-page-sections/"><span class="nav__number" aria-hidden="true">04</span><span>Home page sections</span></a></li>
-<li><a class="nav__link" href="/rhythm-themes-docs/collections-and-search/"><span class="nav__number" aria-hidden="true">05</span><span>Collections and search</span></a></li>
-<li><a class="nav__link" href="/rhythm-themes-docs/product-page/" aria-current="page"><span class="nav__number" aria-hidden="true">06</span><span>Product page</span></a></li>
-<li><a class="nav__link" href="/rhythm-themes-docs/jewelry-features/"><span class="nav__number" aria-hidden="true">07</span><span>Jewelry features</span></a></li>
-<li><a class="nav__link" href="/rhythm-themes-docs/cart-and-pages/"><span class="nav__number" aria-hidden="true">08</span><span>Cart, blog and other pages</span></a></li>
-<li><a class="nav__link" href="/rhythm-themes-docs/faq/"><span class="nav__number" aria-hidden="true">09</span><span>FAQ</span></a></li>
-<li><a class="nav__link" href="/rhythm-themes-docs/support/"><span class="nav__number" aria-hidden="true">10</span><span>Support</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/true-scale/"><span class="nav__number" aria-hidden="true">05</span><span>True Scale</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/collections-and-search/"><span class="nav__number" aria-hidden="true">06</span><span>Collections and search</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/product-page/" aria-current="page"><span class="nav__number" aria-hidden="true">07</span><span>Product page</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/jewelry-features/"><span class="nav__number" aria-hidden="true">08</span><span>Jewelry features</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/cart-and-pages/"><span class="nav__number" aria-hidden="true">09</span><span>Cart, blog and other pages</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/faq/"><span class="nav__number" aria-hidden="true">10</span><span>FAQ</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/support/"><span class="nav__number" aria-hidden="true">11</span><span>Support</span></a></li>
           </ol>
         </nav>
 
@@ -57,7 +58,7 @@
 
     <div class="main">
       <main class="content" id="content" tabindex="-1">
-        <p class="eyebrow">06 · Documentation</p>
+        <p class="eyebrow">07 · Documentation</p>
         <h1 id="product-page">Product page</h1>
 <p>The Cupel product page is laid out like a specimen sheet: images on the left, and on large screens a product information panel on the right that stays in view while customers scroll.</p>
 <h2 id="section-settings">Section settings</h2>
@@ -85,6 +86,18 @@
 <td>Sticky product information on large screens</td>
 <td>Keeps the information panel in view while customers scroll. If the panel is taller than the screen, it scrolls on its own.</td>
 </tr>
+<tr>
+<td>Show add to cart bar on small screens</td>
+<td>Once shoppers scroll past the buy buttons, a bar with the product image, title, price and an add to cart button stays at the bottom of the screen.</td>
+</tr>
+<tr>
+<td>Loupe zoom on product images</td>
+<td>A jeweler's loupe over product images. See <a href="#loupe">Loupe</a>.</td>
+</tr>
+<tr>
+<td>Loupe magnification</td>
+<td>×2, ×2.5 or ×3.</td>
+</tr>
 </tbody>
 </table></div>
 <h2 id="plates">Plates</h2>
@@ -96,6 +109,12 @@
 <li>Describe the image and save.</li>
 </ol>
 <p>Alt text that only repeats the product title isn't shown as a caption. For products with 2 to 8 images, each plate is also listed in the rail's <strong>On this page</strong> index.</p>
+<h2 id="loupe">Loupe</h2>
+<p>With the loupe on, a round lens follows the pointer across product images and shows that spot magnified, so shoppers can inspect stones, settings and engraving. On touch screens, shoppers press and hold an image, then drag; the lens sits above their finger. The large image loads only when the loupe is first used, so it doesn't slow the page down.</p>
+<h2 id="actual-size-block">Actual size block</h2>
+<p>The <strong>True scale</strong> block draws the product at its real size on a millimetre grid, with a ruler and its width. It reads the product's measurements, described in <a href="/rhythm-themes-docs/true-scale/">True Scale</a>. You can also enter a width, shape and band in the block itself, or choose a tightly cropped <strong>Scale image</strong> to show instead of a drawing.</p>
+<p>Under the drawing, shoppers can choose <strong>A coin</strong> or <strong>A bank card</strong> to see an outline of either beside the piece at the same scale. Everyone knows how big these are, so the comparison helps even before the screen is calibrated. On small screens the card is shown upright so it fits.</p>
+<p>The block is hidden on products without a width.</p>
 <h2 id="blocks">Blocks</h2>
 <p>Add, remove and reorder blocks in the product section. The default order is:</p>
 <div class="table-wrap"><table>
@@ -117,6 +136,10 @@
 <tr>
 <td>Price</td>
 <td>Price, sale price, unit price, and a tax and shipping note.</td>
+</tr>
+<tr>
+<td>True scale</td>
+<td>The <a href="#actual-size-block">actual size block</a>.</td>
 </tr>
 <tr>
 <td>Variant picker</td>
@@ -203,6 +226,8 @@
       </main>
       <aside class="aside"><nav class="toc" aria-labelledby="toc-label"><p class="micro" id="toc-label">On this page</p><ol class="toc__list"><li><a href="#section-settings">Section settings</a></li>
 <li><a href="#plates">Plates</a></li>
+<li><a href="#loupe">Loupe</a></li>
+<li><a href="#actual-size-block">Actual size block</a></li>
 <li><a href="#blocks">Blocks</a></li>
 <li><a href="#media">Media</a></li>
 <li><a href="#recommendations">Recommendations</a></li></ol></nav></aside>

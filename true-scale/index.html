@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>True Scale · Cupel theme documentation</title>
+  <meta name="description" content="Documentation for the Cupel Shopify theme by Rhythm Themes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/rhythm-themes-docs/assets/site.css">
+</head>
+<body class="page--true-scale" data-base="/rhythm-themes-docs">
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <div class="shell">
+    <header class="rail" id="rail">
+      <div class="rail__top">
+        <a class="brand" href="/rhythm-themes-docs/">
+          <span class="brand__name">Cupel</span>
+          <span class="brand__label">Theme documentation</span>
+        </a>
+        <button class="rail__toggle" type="button" aria-expanded="false" aria-controls="rail-body" data-nav-toggle>
+          <span class="rail__toggle-text">Menu</span>
+        </button>
+      </div>
+
+      <div class="rail__body" id="rail-body">
+        <div class="search">
+          <label class="visually-hidden" for="search-input">Search the documentation</label>
+          <input class="search__input" id="search-input" type="search" placeholder="Search" autocomplete="off" data-search-input>
+          <p class="visually-hidden" role="status" data-search-status></p>
+          <ul class="search__results" role="list" data-search-results hidden></ul>
+        </div>
+
+        <nav class="nav" aria-label="Documentation">
+          <ol class="nav__list" role="list">
+            <li><a class="nav__link" href="/rhythm-themes-docs/"><span class="nav__number" aria-hidden="true">01</span><span>Getting started</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/theme-settings/"><span class="nav__number" aria-hidden="true">02</span><span>Theme settings</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/header-and-navigation/"><span class="nav__number" aria-hidden="true">03</span><span>Header and navigation rail</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/home-page-sections/"><span class="nav__number" aria-hidden="true">04</span><span>Home page sections</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/true-scale/" aria-current="page"><span class="nav__number" aria-hidden="true">05</span><span>True Scale</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/collections-and-search/"><span class="nav__number" aria-hidden="true">06</span><span>Collections and search</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/product-page/"><span class="nav__number" aria-hidden="true">07</span><span>Product page</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/jewelry-features/"><span class="nav__number" aria-hidden="true">08</span><span>Jewelry features</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/cart-and-pages/"><span class="nav__number" aria-hidden="true">09</span><span>Cart, blog and other pages</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/faq/"><span class="nav__number" aria-hidden="true">10</span><span>FAQ</span></a></li>
+<li><a class="nav__link" href="/rhythm-themes-docs/support/"><span class="nav__number" aria-hidden="true">11</span><span>Support</span></a></li>
+          </ol>
+        </nav>
+
+        <div class="rail__footer">
+          <a class="button button--rail" href="/rhythm-themes-docs/support/">Contact support</a>
+          <p class="rail__note">Replies within two business days</p>
+        </div>
+      </div>
+    </header>
+
+    <div class="main">
+      <main class="content" id="content" tabindex="-1">
+        <p class="eyebrow">05 · Documentation</p>
+        <h1 id="true-scale">True Scale</h1>
+<p>True Scale shows every piece at its real size on the shopper's own screen. Shoppers calibrate their screen once with a bank card, and from then on rings, earrings, pendants and bracelets are drawn at one to one: a 2 mm band looks like 2 mm.</p>
+<p>The same measurements power the scale hero, the scale rule, the drawer index, the collection scale view, the cart tray and the product page's actual size block. You enter them once per product.</p>
+<h2 id="set-up-product-measurements">Set up product measurements</h2>
+<p>True Scale reads three product metafields. Create them once:</p>
+<ol>
+<li>In your Shopify admin, go to <strong>Settings &gt; Metafields and metaobjects &gt; Products</strong>.</li>
+<li>Click <strong>Add definition</strong> and create:</li>
+</ol>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Namespace and key</th>
+<th>Type</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Width (mm)</td>
+<td><code>custom.width_mm</code></td>
+<td>Decimal</td>
+<td><code>18</code></td>
+</tr>
+<tr>
+<td>Shape</td>
+<td><code>custom.shape</code></td>
+<td>Single line text</td>
+<td><code>hoop</code></td>
+</tr>
+<tr>
+<td>Band (mm)</td>
+<td><code>custom.band_mm</code></td>
+<td>Decimal, optional</td>
+<td><code>2.2</code></td>
+</tr>
+</tbody>
+</table></div>
+<ol start="3">
+<li>Open each product and fill in the values in the <strong>Metafields</strong> card at the bottom of the page.</li>
+</ol>
+<p>If your store already uses different metafields, enter their namespace and key in <strong>Theme settings &gt; True scale &gt; Product measurements</strong>.</p>
+<h3 id="what-to-measure">What to measure</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Shape</th>
+<th>Width means</th>
+<th>Use it for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ring</code></td>
+<td>Outer diameter of the band</td>
+<td>Rings and bands</td>
+</tr>
+<tr>
+<td><code>hoop</code></td>
+<td>Outer diameter of the hoop</td>
+<td>Hoop earrings and huggies</td>
+</tr>
+<tr>
+<td><code>stud</code></td>
+<td>Diameter of the stud</td>
+<td>Studs and small round earrings</td>
+</tr>
+<tr>
+<td><code>disc</code></td>
+<td>Diameter of the disc</td>
+<td>Lockets, coins and round pendants</td>
+</tr>
+<tr>
+<td><code>bangle</code></td>
+<td>Inner diameter</td>
+<td>Bangles, cuffs and rigid bracelets</td>
+</tr>
+<tr>
+<td><code>pendant</code></td>
+<td>Width of the drop</td>
+<td>Drops, pendants and climbers. Drawn one and a half times as tall as it is wide</td>
+</tr>
+<tr>
+<td><code>chain</code></td>
+<td>Thickness of one link</td>
+<td>Chains and chain bracelets. A 40 mm length is drawn</td>
+</tr>
+<tr>
+<td><code>strand</code></td>
+<td>Diameter of one pearl or bead</td>
+<td>Pearl and bead strands. A 40 mm length is drawn</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Band</strong> sets how thick a ring, hoop or bangle line is drawn. Leave it empty and Cupel uses a thickness in proportion to the width.</p>
+<p>A product without a width, or with a shape not in this list, is shown with its photograph instead, marked <strong>Not drawn to scale</strong> in the collection scale view.</p>
+<h2 id="screen-calibration">Screen calibration</h2>
+<p>Screens show the same number of pixels at very different sizes, so Cupel asks shoppers to calibrate once:</p>
+<ol>
+<li>The shopper clicks <strong>Calibrate your screen</strong>, found in the status bar, the scale hero, the product page and the cart.</li>
+<li>They hold any bank, ID or loyalty card against the screen and drag the slider until the outline matches the card. All of these cards share one standard size, 85.6 × 53.98 mm.</li>
+<li>They click <strong>Save</strong>. The setting is kept in their browser for that device.</li>
+</ol>
+<p>Before calibrating, sizes are close but approximate, and the product page says so. After calibrating, the status bar shows <strong>Screen calibrated · showing 1 : 1</strong>.</p>
+<p>To turn calibration off for your whole store, uncheck <strong>Theme settings &gt; True scale &gt; Enable screen calibration</strong>.</p>
+<h2 id="drawing-metal">Drawing metal</h2>
+<p><strong>Theme settings &gt; True scale &gt; Drawing metal</strong> sets the finish of every measured drawing: <strong>Yellow gold</strong>, <strong>White gold and silver</strong> or <strong>Rose gold</strong>. Choose the metal most of your catalogue is made in.</p>
+<h2 id="where-measurements-appear">Where measurements appear</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Where</th>
+<th>What shoppers see</th>
+<th>Learn more</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Status bar</td>
+<td>Whether the screen is calibrated, and the shopper's saved ring size</td>
+<td><a href="/rhythm-themes-docs/header-and-navigation/#status-bar">Header and navigation</a></td>
+</tr>
+<tr>
+<td>Scale hero</td>
+<td>A product photograph that turns into its measured drawing as shoppers drag across it</td>
+<td><a href="/rhythm-themes-docs/home-page-sections/#scale-hero">Home page sections</a></td>
+</tr>
+<tr>
+<td>Scale rule</td>
+<td>Pieces on one ruler at the same scale. Choosing one shows its photo, price and link</td>
+<td><a href="/rhythm-themes-docs/home-page-sections/#scale-rule">Home page sections</a></td>
+</tr>
+<tr>
+<td>Drawer index</td>
+<td>Each collection with the size range of its pieces</td>
+<td><a href="/rhythm-themes-docs/home-page-sections/#drawer-index">Home page sections</a></td>
+</tr>
+<tr>
+<td>Ring sizer</td>
+<td>A circle at the inner diameter of each ring size</td>
+<td><a href="/rhythm-themes-docs/home-page-sections/#ring-sizer">Home page sections</a></td>
+</tr>
+<tr>
+<td>Collection scale view</td>
+<td>Every piece in the collection at its real size on a millimetre grid</td>
+<td><a href="/rhythm-themes-docs/collections-and-search/#scale-view">Collections and search</a></td>
+</tr>
+<tr>
+<td>Product page</td>
+<td>The actual size block, with a coin or bank card next to the piece for comparison</td>
+<td><a href="/rhythm-themes-docs/product-page/#actual-size-block">Product page</a></td>
+</tr>
+<tr>
+<td>Cart</td>
+<td>The tray: everything in the cart side by side at real size</td>
+<td><a href="/rhythm-themes-docs/cart-and-pages/#actual-size-tray">Cart and pages</a></td>
+</tr>
+</tbody>
+</table></div>
+        <nav class="pager" aria-label="Pages"><a class="pager__link" href="/rhythm-themes-docs/home-page-sections/"><span class="micro">Previous</span><span class="pager__title">Home page sections</span></a><a class="pager__link pager__link--next" href="/rhythm-themes-docs/collections-and-search/"><span class="micro">Next</span><span class="pager__title">Collections and search</span></a></nav>
+      </main>
+      <aside class="aside"><nav class="toc" aria-labelledby="toc-label"><p class="micro" id="toc-label">On this page</p><ol class="toc__list"><li><a href="#set-up-product-measurements">Set up product measurements</a></li>
+<li><a href="#screen-calibration">Screen calibration</a></li>
+<li><a href="#drawing-metal">Drawing metal</a></li>
+<li><a href="#where-measurements-appear">Where measurements appear</a></li></ol></nav></aside>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>Cupel is a Shopify theme by Rhythm Themes. <a href="/rhythm-themes-docs/support/">Contact support</a></p>
+  </footer>
+
+  <script src="/rhythm-themes-docs/assets/site.js" defer></script>
+</body>
+</html>
